@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pronósticos Deportivos | Tu As Bajo la Manga</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+    header {
+      background-color: #b30000;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    nav {
+      background-color: #111;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    .intro {
+      text-align: center;
+    }
+    .intro h2 {
+      color: #e60000;
+    }
+    .pronosticos {
+      background-color: #1a1a1a;
+      border: 1px solid #b30000;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 10px;
+    }
+    .cta {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .cta a {
+      background-color: #e60000;
+      color: #fff;
+      padding: 15px 25px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+    .cta a:hover {
+      background-color: #ff1a1a;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #111;
+      color: #777;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tu As Bajo la Manga</h1>
+    <p>Pronósticos Deportivos que te hacen ganar</p>
+  </header>
+
+  <nav>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#pronosticos">Pronósticos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="sobre-mi" class="intro">
+    <h2>¿Quién soy?</h2>
+    <p>Soy un apasionado del deporte y las estadísticas. Llevo años estudiando tendencias, cuotas y resultados. Ahora comparto mis mejores pronósticos para ayudarte a ganar dinero de verdad.</p>
+  </section>
+
+  <section id="pronosticos">
+    <h2 style="text-align:center; color:#e60000;">Pronósticos de Hoy</h2>
+
+    <div class="pronosticos">
+      <h3>⚽ Liga Española: Real Madrid vs Valencia</h3>
+      <p><strong>Pronóstico:</strong> Gana Real Madrid & Más de 2.5 goles</p>
+      <p><strong>Cuota:</strong> 2.10</p>
+    </div>
+
+    <div class="pronosticos">
+      <h3>🎾 US Open: Djokovic vs Alcaraz</h3>
+      <p><strong>Pronóstico:</strong> Más de 3.5 sets</p>
+      <p><strong>Cuota:</strong> 1.85</p>
+    </div>
+
+    <div class="pronosticos">
+      <h3>🏀 NBA: Lakers vs Warriors</h3>
+      <p><strong>Pronóstico:</strong> Warriors +6.5 Handicap</p>
+      <p><strong>Cuota:</strong> 1.95</p>
+    </div>
+
+    <div class="cta">
+      <a href="#contacto">¡Quiero más pronósticos!</a>
+    </div>
+  </section>
+
+  <section id="contacto" class="intro">
+    <h2>¿Quieres ganar con nosotros?</h2>
+    <p>Contáctame para recibir pronósticos premium diarios y asesoría personalizada.</p>
+    <div class="cta">
+      <a href="https://wa.me/2018931375" target="_blank">📲 Escríbeme por WhatsApp</a>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Tu As Bajo la Manga — Todos los derechos reservados.
+  </footer>
+</body>
+</html>
